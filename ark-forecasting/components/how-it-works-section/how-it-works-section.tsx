@@ -5,7 +5,7 @@ import { howItWorksData } from "@/components/how-it-works-section/how-it-works-d
 
 export const HowItWorksSection = () => {
   return (
-    <section className="w-full py-20 md:py-32 bg-muted/30 relative overflow-hidden">
+    <section id="workflow" className="w-full py-20 md:py-32 bg-muted/30 relative overflow-hidden">
       <div className="absolute inset-0 -z-10 h-full w-full bg-white dark:bg-black bg-[linear-gradient(to_right,#f0f0f0_1px,transparent_1px),linear-gradient(to_bottom,#f0f0f0_1px,transparent_1px)] dark:bg-[linear-gradient(to_right,#1f1f1f_1px,transparent_1px),linear-gradient(to_bottom,#1f1f1f_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_50%,#000_40%,transparent_100%)]"></div>
 
       <div className="container px-4 md:px-6 relative">
@@ -23,11 +23,10 @@ export const HowItWorksSection = () => {
             How It Works
           </Badge>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
-            Start Forecasting in 3 Simple Steps
+            Your weekly buying workflow
           </h2>
           <p className="max-w-[800px] text-muted-foreground md:text-lg">
-            Get accurate demand predictions and optimized inventory
-            recommendations within minutes of setup.
+            Go from invoice lines to a shortlist you can take to your next supplier order.
           </p>
         </motion.div>
 

@@ -32,9 +32,7 @@ export const HeroSection = ({ handleBookDemo, handleSignUp }: HeroSectionProps) 
             Predict Demand, Optimize Inventory with AI
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Transform your inventory management with AI-powered demand
-            forecasting. Reduce stockouts, minimize excess inventory, and
-            maximize profitability with intelligent predictions.
+            Turn item-level sales and stock counts into a weekly buying plan. See what may run short, review expected demand and take suggested quantities into your next supplier order.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button
@@ -61,7 +59,7 @@ export const HeroSection = ({ handleBookDemo, handleSignUp }: HeroSectionProps) 
             </div>
             <div className="flex items-center gap-1">
               <Check className="size-4 text-primary" />
-              <span>Set up in 2 minutes</span>
+              <span>File-based setup</span>
             </div>
             <div className="flex items-center gap-1">
               <Check className="size-4 text-primary" />

@@ -6,7 +6,7 @@ import type { PricingPlan } from "@/components/price-section/price-data";
 
 type PricePlanCardProps = {
   delay: number;
-  onPrimaryAction: (action: PricingPlan["action"]) => void;
+  onPrimaryAction: (action: PricingPlan["action"], plan: string) => void;
   plan: PricingPlan;
 };
 
@@ -61,7 +61,7 @@ export const PricePlanCard = ({
                 : "bg-muted hover:bg-muted/80"
             }`}
             variant={plan.popular ? "default" : "outline"}
-            onClick={() => onPrimaryAction(plan.action)}
+            onClick={() => onPrimaryAction(plan.action, plan.name.toLowerCase())}
           >
             {plan.cta}
           </Button>

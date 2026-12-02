@@ -7,17 +7,17 @@ export const faqList = [
   {
     question: "What data do I need to get started?",
     answer:
-      "You'll need at least 12 months of historical sales data for best results. We support data import from most e-commerce platforms, ERPs, or CSV files. The more data you provide, the more accurate your forecasts will be.",
+      "Start with dated sales quantities and a consistent item code. You can upload Xero sales invoice CSVs, MYOB AccountRight desktop Item Sales exports or a mapped CSV. Add a dated stock count for reorder quantities.",
   },
   {
-    question: "How long does implementation take?",
+    question: "How do I review my first forecast?",
     answer:
-      "Most customers are up and running within 24-48 hours. Our onboarding team will help you connect your data sources and configure your first forecasts during the setup process.",
+      "Preview the dates, items and locations in Data Input, then run a forecast. In Replenishments, select the run and review the items approaching their lead-time buffer.",
   },
   {
     question: "Can I integrate with my existing systems?",
     answer:
-      "Yes, we offer integrations with popular e-commerce platforms (Shopify, Amazon, WooCommerce), ERPs (NetSuite, SAP, QuickBooks), and 3PLs. We also provide API access for custom integrations.",
+      "Export files from Xero or MYOB AccountRight, or map a sales CSV from another system. When your stock count and forecast cover the order window, download a shortlist for your existing purchasing process.",
   },
   {
     question: "What happens if I reach my monthly SKU run limit?",

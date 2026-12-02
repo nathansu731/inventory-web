@@ -5,16 +5,16 @@ import { PricePlanCard } from "@/components/price-section/price-plan-card";
 
 type PriceSectionProps = {
   handleContactSales: () => void;
-  handleSignUp: () => void;
+  handleSignUp: (plan: string) => void;
 };
 
 export const PriceSection = ({ handleContactSales, handleSignUp }: PriceSectionProps) => {
-  const handlePrimaryAction = (action: PricingAction) => {
+  const handlePrimaryAction = (action: PricingAction, plan: string) => {
     if (action === "sales") {
       handleContactSales();
       return;
     }
-    handleSignUp();
+    handleSignUp(plan);
   };
 
   return (

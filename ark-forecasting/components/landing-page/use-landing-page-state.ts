@@ -55,12 +55,14 @@ export const useLandingPageState = () => {
     setTheme(theme === "dark" ? "light" : "dark");
   };
 
-  const handleSignUp = () => {
+  const openSignup = (plan = "free") => {
     trackEvent("cta_click", {
       cta_name: "sign_up_for_free",
       location: "landing_page",
     });
-    window.location.assign(SIGN_UP_URL);
+    const target = new URL(SIGN_UP_URL);
+    if (plan === "launch" || plan === "professional") target.searchParams.set("plan", plan);
+    window.location.assign(target.href);
   };
 
   const openLeadModal = (nextLeadType: LeadType) => {
@@ -91,7 +93,8 @@ export const useLandingPageState = () => {
     handleBookDemo: () => openLeadModal("demo"),
     handleContactSales: () => openLeadModal("sales"),
     handleLeadSubmit,
-    handleSignUp,
+    handleSignUp: () => openSignup(),
+    handlePlanSignUp: openSignup,
     handleTalkToExpert: () => openLeadModal("expert"),
     isLeadModalOpen,
     isScrolled,

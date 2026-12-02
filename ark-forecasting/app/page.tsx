@@ -20,6 +20,7 @@ export default function LandingPage() {
     handleContactSales,
     handleLeadSubmit,
     handleSignUp,
+    handlePlanSignUp,
     handleTalkToExpert,
     isLeadModalOpen,
     isScrolled,
@@ -46,7 +47,7 @@ export default function LandingPage() {
         <HowItWorksSection />
         <TeamSection />
         <CustomFeaturesSection handleTalkToExpert={handleTalkToExpert} />
-        <PriceSection handleContactSales={handleContactSales} handleSignUp={handleSignUp} />
+        <PriceSection handleContactSales={handleContactSales} handleSignUp={handlePlanSignUp} />
         <FaqSection />
         <CallToActionSection handleContactSales={handleContactSales} handleSignUp={handleSignUp} />
       </main>

@@ -5,19 +5,19 @@ export const features = [
   {
     title: "AI-Powered Demand Forecasting",
     description:
-      "Predict future demand with machine learning algorithms that analyze historical data and market trends.",
+      "Forecast unit demand by item and location from your sales history.",
     icon: <Brain className="size-5" />,
   },
   {
     title: "Inventory Optimization",
     description:
-      "Optimize stock levels to reduce carrying costs while preventing stockouts and overstock situations.",
+      "See which items may run short and check the stock count behind each buying decision.",
     icon: <Package className="size-5" />,
   },
   {
-    title: "Automated Reordering",
+    title: "Reorder Shortlist",
     description:
-      "Set up intelligent reorder points and automate purchase orders based on forecasted demand.",
+      "Export suggested quantities and order-by dates for review before placing supplier orders.",
     icon: <Zap className="size-5" />,
   },
   {
@@ -27,15 +27,15 @@ export const features = [
     icon: <BarChart className="size-5" />,
   },
   {
-    title: "Multi-Channel Integration",
+    title: "Accounting File Imports",
     description:
-      "Connect with your sales channels, ERPs, and marketplaces for unified inventory management.",
+      "Upload Xero invoice CSVs, MYOB AccountRight Item Sales exports or your own sales CSV.",
     icon: <Target className="size-5" />,
   },
   {
-    title: "Supplier Management",
+    title: "Scenario Comparison",
     description:
-      "Track supplier performance, lead times, and costs to optimize your supply chain operations.",
+      "Compare a change in demand with the baseline forecast before deciding how much to buy.",
     icon: <Users className="size-5" />,
   },
 ];
